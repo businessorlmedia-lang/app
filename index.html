@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WazwanWay Prototype</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell nav-row">
+        <div class="brand">
+          <span class="brand-mark">WazwanWay</span>
+          <span class="brand-sub">A Product By ORL Media</span>
+        </div>
+        <nav class="nav-links">
+          <a class="is-active" href="./index.html">Home</a>
+          <a href="./dishes.html">Dishes</a>
+          <a href="./restaurants.html">Restaurants</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="shell hero-grid">
+          <div>
+            <span class="eyebrow">Kashmir's Culinary Prototype</span>
+            <h1>The Royal Table of Kashmir</h1>
+            <p>
+              A static website prototype of WazwanWay, built from your app’s current dishes,
+              restaurants, and luxury editorial design language so you can review a web version
+              without needing the full stack running.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="./restaurants.html">Explore Restaurants</a>
+              <a class="button button-secondary" href="./dishes.html">Browse Dishes</a>
+            </div>
+          </div>
+          <aside class="hero-panel">
+            <img src="./assets/dishes/gushtaba.jpg" alt="Gushtaba">
+            <p class="caption">
+              Wazwan is not just a meal. It is a ceremonial spread of hospitality, storytelling,
+              and dishes that define Kashmir’s most memorable food experience.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <div class="shell quote-strip">
+        <p>
+          Prepared by the <strong>waza</strong>, Kashmir's master chefs, Wazwan can unfold across
+          dozens of courses, from fiery gravies and yogurt-based classics to chutneys, greens, and
+          the grand finale of <strong>Gushtaba</strong>.
+        </p>
+      </div>
+
+      <section class="section">
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Signature Courses</span>
+              <h2>Featured Wazwan Dishes</h2>
+            </div>
+            <p>Click any dish card to open a quick-detail popup with pricing, history, and a tourist tip.</p>
+          </div>
+          <div class="grid-4" data-home-dishes></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Where To Eat</span>
+              <h2>The Finest Wazwan Restaurants</h2>
+            </div>
+            <p>Open details, call directly, or jump to Google Maps from this static web prototype.</p>
+          </div>
+          <div class="restaurant-layout" data-home-restaurants></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell grid-3">
+          <article class="stat-card">
+            <span class="eyebrow">Prototype Mode</span>
+            <div class="stat-number">19</div>
+            <p>Wazwan dishes included in the portable website data set.</p>
+          </article>
+          <article class="stat-card">
+            <span class="eyebrow">Srinagar Focus</span>
+            <div class="stat-number">7</div>
+            <p>Restaurant profiles available with map and contact details.</p>
+          </article>
+          <article class="stat-card">
+            <span class="eyebrow">Built For Review</span>
+            <div class="stat-number">3</div>
+            <p>Static pages: home, dishes, and restaurants for quick client walkthroughs.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer-row">
+        <div>WazwanWay static prototype inside the `website` folder.</div>
+        <div>Made for previews, content reviews, and design approvals.</div>
+      </div>
+    </footer>
+
+    <div class="modal" data-modal>
+      <div class="modal-panel">
+        <div style="position: relative;">
+          <button class="modal-close" type="button" data-close-modal>Close</button>
+          <img class="modal-media" data-modal-image src="" alt="">
+        </div>
+        <div class="modal-body">
+          <span class="eyebrow">Quick View</span>
+          <h2 data-modal-title></h2>
+          <p data-modal-summary></p>
+          <div class="card-meta" data-modal-actions></div>
+          <div class="detail-grid">
+            <article class="detail-box">
+              <h4 data-modal-body-1-title></h4>
+              <p data-modal-body-1-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-2-title></h4>
+              <p data-modal-body-2-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-3-title></h4>
+              <p data-modal-body-3-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-4-title></h4>
+              <p data-modal-body-4-text></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

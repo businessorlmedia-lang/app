@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WazwanWay Restaurants Prototype</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell nav-row">
+        <div class="brand">
+          <span class="brand-mark">WazwanWay</span>
+          <span class="brand-sub">A Product By ORL Media</span>
+        </div>
+        <nav class="nav-links">
+          <a href="./index.html">Home</a>
+          <a href="./dishes.html">Dishes</a>
+          <a class="is-active" href="./restaurants.html">Restaurants</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="page-hero">
+        <span class="eyebrow">Restaurant Finder</span>
+        <h1>Find the right Wazwan table in Srinagar.</h1>
+        <p>
+          This static prototype includes contact numbers, map links, and restaurant quick-view
+          popups to mirror the full app in a lightweight website format.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="page-grid">
+          <aside class="page-panel filters">
+            <div class="filter-block">
+              <h3>City</h3>
+              <div class="filter-list">
+                <button class="filter-button is-active" data-restaurant-filter="All">All places</button>
+                <button class="filter-button" data-restaurant-filter="Srinagar">Srinagar</button>
+              </div>
+            </div>
+          </aside>
+
+          <div>
+            <div class="toolbar">
+              <strong data-restaurant-count>0 restaurants</strong>
+              <input data-restaurant-search type="search" placeholder="Search restaurant or location">
+            </div>
+            <div class="restaurant-layout" data-restaurants-list></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" data-modal>
+      <div class="modal-panel">
+        <div style="position: relative;">
+          <button class="modal-close" type="button" data-close-modal>Close</button>
+          <img class="modal-media" data-modal-image src="" alt="">
+        </div>
+        <div class="modal-body">
+          <span class="eyebrow">Restaurant Quick View</span>
+          <h2 data-modal-title></h2>
+          <p data-modal-summary></p>
+          <div class="card-meta" data-modal-actions></div>
+          <div class="detail-grid">
+            <article class="detail-box">
+              <h4 data-modal-body-1-title></h4>
+              <p data-modal-body-1-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-2-title></h4>
+              <p data-modal-body-2-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-3-title></h4>
+              <p data-modal-body-3-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-4-title></h4>
+              <p data-modal-body-4-text></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

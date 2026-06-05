@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WazwanWay Dishes Prototype</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell nav-row">
+        <div class="brand">
+          <span class="brand-mark">WazwanWay</span>
+          <span class="brand-sub">A Product By ORL Media</span>
+        </div>
+        <nav class="nav-links">
+          <a href="./index.html">Home</a>
+          <a class="is-active" href="./dishes.html">Dishes</a>
+          <a href="./restaurants.html">Restaurants</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="page-hero">
+        <span class="eyebrow">Dish Library</span>
+        <h1>Signature dishes from the Wazwan table.</h1>
+        <p>
+          A prototype browse page for WazwanWay showing local images, searchable content, and
+          filterable Wazwan courses.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="page-grid">
+          <aside class="page-panel filters">
+            <div class="filter-block">
+              <h3>Categories</h3>
+              <div class="filter-list">
+                <button class="filter-button is-active" data-dish-filter="All">All dishes</button>
+                <button class="filter-button" data-dish-filter="Wazwan">Wazwan</button>
+                <button class="filter-button" data-dish-filter="Street Food">Street Food</button>
+                <button class="filter-button" data-dish-filter="Budget Eats">Budget Eats</button>
+                <button class="filter-button" data-dish-filter="Luxury Dining">Luxury Dining</button>
+              </div>
+            </div>
+          </aside>
+
+          <div>
+            <div class="toolbar">
+              <strong data-dish-count>0 dishes</strong>
+              <input data-dish-search type="search" placeholder="Search dishes, styles, or ingredients">
+            </div>
+            <div class="grid-3" data-dishes-list></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" data-modal>
+      <div class="modal-panel">
+        <div style="position: relative;">
+          <button class="modal-close" type="button" data-close-modal>Close</button>
+          <img class="modal-media" data-modal-image src="" alt="">
+        </div>
+        <div class="modal-body">
+          <span class="eyebrow">Dish Quick View</span>
+          <h2 data-modal-title></h2>
+          <p data-modal-summary></p>
+          <div class="card-meta" data-modal-actions></div>
+          <div class="detail-grid">
+            <article class="detail-box">
+              <h4 data-modal-body-1-title></h4>
+              <p data-modal-body-1-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-2-title></h4>
+              <p data-modal-body-2-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-3-title></h4>
+              <p data-modal-body-3-text></p>
+            </article>
+            <article class="detail-box">
+              <h4 data-modal-body-4-title></h4>
+              <p data-modal-body-4-text></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
